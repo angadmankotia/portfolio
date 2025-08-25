@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angad Mankotia | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 🌙 Dark Mode Toggle -->
+  <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  <!-- 👤 Photo Section -->
+  <aside id="photo-section">
+    <img src="profile.jpg" alt="Angad Mankotia" />
+  </aside>
+
+  <main>
+    <header>
+      <h1>Angad Mankotia</h1>
+      <p id="tagline" class="typing">Web Developer | Designer | Creative Thinker</p>
+
+      <!-- 📄 Resume Button -->
+      <a href="resume.pdf" download class="resume-btn">📄 Download Resume</a>
+    </header>
+
+    <section>
+      <h2 class="toggle-header" data-target="about-content" role="button" tabindex="0" aria-expanded="false" aria-controls="about-content">About Me</h2>
+      <div id="about-content" class="content">
+        <p>Hello! I'm Angad, a passionate developer who loves building clean and functional websites. I enjoy solving real-world problems through design and code.</p>
+      </div>
+    </section>
+
+<section>
+  <h2 class="toggle-header" data-target="projects-content" role="button" tabindex="0" aria-expanded="false" aria-controls="projects-content">Projects</h2>
+  <div id="projects-content" class="content projects-grid">
+    <div class="project-card">
+      <img src="project1.png" alt="Project 1 Screenshot">
+      <h3>Portfolio Website</h3>
+      <p>This website showcases my skills, resume, and creative work.</p>
+      <a href="#" target="_blank">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <img src="project2.png" alt="Project 2 Screenshot">
+      <h3>Weather App</h3>
+      <p>A web app that fetches real-time weather using OpenWeather API.</p>
+      <a href="#" target="_blank">Try Now</a>
+    </div>
+
+    <div class="project-card">
+      <img src="project3.png" alt="Project 3 Screenshot">
+      <h3>Todo Tracker</h3>
+      <p>A productivity app to manage your daily tasks and progress.</p>
+      <a href="#" target="_blank">Check it out</a>
+    </div>
+  </div>
+</section>
+
+    <section>
+  <h2 class="toggle-header" data-target="contact-content" role="button" tabindex="0" aria-expanded="false" aria-controls="contact-content">Contact</h2>
+  <div id="contact-content" class="content">
+    <p>Email: <a href="mailto:angadmankotia3@gmail.com">angadmankotia3@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/angad" target="_blank">linkedin.com/in/angad</a></p>
+    <p>GitHub: <a href="https://github.com/angad" target="_blank">github.com/angad</a></p>
+  </div>
+</section>
+
+  </main>
+
+  <!-- ⬆️ Scroll to Top Button -->
+  <button id="scrollTopBtn" aria-label="Scroll to top">⬆️</button>
+
+  <footer>
+    &copy; 2025 Angad Mankotia. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
